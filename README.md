@@ -22,13 +22,13 @@ I work as a backend Java developer handling production issues, and these project
 I used generative AI tools as learning aids throughout this course. They helped me understand machine learning concepts, plan how to structure my notebooks, draft and improve written explanations, and figure out errors when my code did not run. I typed and ran the code myself, fixed my own mistakes, and checked every output before submitting. AI helped me learn faster, but I made sure I understood each step of every project.<br>
 
 ## Projects Completed in This Course<br>
-- Project 1 Chapter 1: Machine Learning Review<br>
-- Project 2 Chapter 3: Classification<br>
-- Project 3 Chapter 5: Support Vector Machines<br>
-- Project 4 Chapter 6: Decision Trees<br>
-- Project 5 Chapter 8: Dimensionality Reduction<br>
-- Project 6 Chapter 10: Artificial Neural Networks<br>
-- Project 7 Chapter 16: Natural Language Processing<br>
+- Project 1 Chapter 1: Machine Learning Review – [Project 1 - Chapter 1 Machine Learning Review - Trinadh.pdf](https://drive.google.com/file/d/18OBEVOiLHW22cMPiMW0eHQf1-LeHzjam/view)<br>
+- Project 2 Chapter 3: Classification – [Thimmisetty_03_classification.ipynb](https://colab.research.google.com/drive/14i8gTaLfKyFTXold5rohSYXkZ4mo8xLg)<br>
+- Project 3 Chapter 5: Support Vector Machines – [Thimmisetty_Module3_SVM.ipynb](https://colab.research.google.com/drive/102eB7jM4D5J48UwTuqYfT7VmCe4h8UcX)<br>
+- Project 4 Chapter 6: Decision Trees – [Thimmisetty_module4_decisionTrees.ipynb](https://colab.research.google.com/drive/1CaSSltvn2EWFUST_CVRyk4BjpkwyOkXn)<br>
+- Project 5 Chapter 8: Dimensionality Reduction – [Module_05_dimensionality_reduction_Trinadh.ipynb](https://colab.research.google.com/drive/1_xp3DXES3Hy0e2Deamc4FIWAq1miPGoU)<br>
+- Project 6 Chapter 10: Artificial Neural Networks – [Trinadh_Thimmisetty_neural_nets_with_keras.ipynb](https://colab.research.google.com/drive/1xdCRB5jTdcmiqFmCb3m2jivzqJLRyoKh)<br>
+- Project 7 Chapter 16: Natural Language Processing – [Trinadh_Module _7_Assignment_Project 7.ipynb](https://colab.research.google.com/drive/1ujW_MObZ_1pi3APZhaU_MWpmAM745Vji)<br>
 
 ## Link to the Project Notebooks<br>
 [Link to Project on Google Drive](https://drive.google.com/drive/folders/19uJSh33rxhynrhGLwLOoSJwtElV8Minv?usp=sharing)
